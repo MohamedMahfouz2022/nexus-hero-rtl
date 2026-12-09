@@ -315,11 +315,11 @@ export default function Home() {
                 <p className="mt-3 text-[12.5px] text-[#8b9bbd]">
                   IBM Plex Sans Arabic · أوزان ٣٠٠ إلى ٧٠٠ · تباعد أسطر مريح للقراءة الطويلة
                 </p>
-                <div className="mt-5 flex items-center gap-3 border-t border-white/[0.08] pt-4">
+                <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-white/[0.08] pt-4">
                   <span className="rounded-md bg-white/[0.06] px-2 py-1 text-[11px] text-[#c9d6f2]">اكتشف</span>
                   <span className="rounded-md bg-white/[0.06] px-2 py-1 text-[11px] text-[#c9d6f2]">تعلّم</span>
                   <span className="rounded-md bg-white/[0.06] px-2 py-1 text-[11px] text-[#c9d6f2]">استمتع</span>
-                  <span className="text-[11px] text-[#7f8fb0]" dir="ltr">Discover · Learn · Enjoy</span>
+                  <span className="ms-auto whitespace-nowrap text-[10.5px] text-[#7f8fb0]" dir="ltr">Discover · Learn · Enjoy</span>
                 </div>
               </div>
             </div>
