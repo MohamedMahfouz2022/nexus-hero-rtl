@@ -165,7 +165,7 @@ export default function Home() {
           </div>
 
           {/* visual */}
-          <div className="rise rise-2 relative">
+          <div className="rise rise-2 relative mx-auto w-full max-w-2xl lg:max-w-none">
             <div
               aria-hidden
               className="absolute -inset-8 -z-10 rounded-[3rem] bg-[radial-gradient(circle_at_65%_25%,rgba(79,140,255,0.24),transparent_62%)] blur-2xl"
@@ -237,7 +237,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid gap-4 lg:grid-cols-3">
             {pillars.map((pillar) => (
               <article
                 key={pillar.title}
